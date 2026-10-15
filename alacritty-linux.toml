@@ -1,15 +1,13 @@
 # Windows path:
 # %appdata%/alacritty/alacritty.toml
 
-general.import = [
-    "catppuccin-mocha.toml"
+[general]
+import = [
+    "~/.config/alacritty/catppuccin-mocha.toml"
 ]
 
-# Working directory
-general.working_directory = "~"  # Default: "None"
-
-# Live config reload (changes require restart)
-general.live_config_reload = true  # Default: true
+working_directory = "~"
+live_config_reload = true
 
 
 [window]
@@ -85,7 +83,7 @@ unfocused_hollow = true  # Default: true
 thickness = 0.15  # Default: 0.15
 
 [font]
-normal = { family = "Consolas", style = "Regular" }
+normal = { family = "monospace", style = "Regular" }
 size = 10.75  # Default: 11.25
 
 # Offset is extra space around each character
